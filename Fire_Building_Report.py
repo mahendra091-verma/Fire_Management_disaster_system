@@ -1,4 +1,4 @@
-""" LATEST MODIFICATION ON 23 dec 2026"""
+""" LATEST MODIFICATION ON 23 December 2026"""
 import os
 import ezdxf
 from num2words import num2words
